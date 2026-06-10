@@ -1,0 +1,27 @@
+# Deep learning
+torch
+torchvision
+
+# Audio processing (used in preprocessing notebook)
+librosa
+soundfile
+
+# Image I/O
+Pillow
+
+# Data / numerical
+pandas
+numpy
+
+# ML utilities & metrics
+scikit-learn
+
+# Plotting (descriptive figures)
+matplotlib
+seaborn
+
+# Notebook environment
+jupyterlab
+
+# Note: 01_preprocessing.ipynb uses `google.colab` (Colab-only).
+# It is not pip-installable; remove/adapt that cell when running locally.

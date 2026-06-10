@@ -1,0 +1,30 @@
+# Jupyter / Colab
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data and model artefacts (keep OUT of the repo)
+data/
+*.wav
+*.png
+*.jpg
+*.pth
+*.pt
+*.npy
+*.pkl
+*.zip
+
+# Editor
+.vscode/
+.idea/
